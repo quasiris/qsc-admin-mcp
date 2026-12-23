@@ -1,0 +1,21 @@
+{
+  "name": "qsc-admin",
+  "version": "1.2.17",
+  "description": "Operate QSC Admin via MCP (searchapps, config, feeding, RBAC).",
+  "author": {
+    "name": "Quasiris"
+  },
+  "keywords": ["qsc", "admin", "mcp"],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "ADMIN_MCP_URL": {
+        "type": "string",
+        "title": "Admin MCP URL",
+        "description": "Streamable HTTP endpoint, including the endpoint path",
+        "default": "https://qsc.quasiris.de/qsc-admin-mcp"
+      }
+    },
+    "required": ["ADMIN_MCP_URL"]
+  }
+}

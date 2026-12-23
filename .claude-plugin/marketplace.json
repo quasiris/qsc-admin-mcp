@@ -1,0 +1,14 @@
+{
+  "name": "qsc",
+  "description": "QSC Claude Code plugins for operating Admin via MCP.",
+  "owner": {
+    "name": "Quasiris"
+  },
+  "plugins": [
+    {
+      "name": "qsc-admin",
+      "source": "./claude-code",
+      "description": "Operate QSC Admin via MCP"
+    }
+  ]
+}

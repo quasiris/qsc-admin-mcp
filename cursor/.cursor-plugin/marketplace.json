@@ -1,0 +1,16 @@
+{
+  "name": "qsc",
+  "owner": {
+    "name": "Quasiris"
+  },
+  "metadata": {
+    "description": "QSC Cursor plugins for operating Admin via MCP."
+  },
+  "plugins": [
+    {
+      "name": "qsc-admin",
+      "source": "./",
+      "description": "Operate QSC Admin via MCP"
+    }
+  ]
+}

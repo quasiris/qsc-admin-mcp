@@ -1,0 +1,24 @@
+{
+  "name": "qsc-admin",
+  "version": "1.2.17",
+  "description": "Operate QSC Admin via MCP (searchapps, config, feeding, RBAC).",
+  "author": {
+    "name": "Quasiris"
+  },
+  "keywords": ["qsc", "admin", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "QSC Admin",
+    "shortDescription": "Operate QSC Admin via MCP",
+    "longDescription": "Connect Codex to qsc-admin-mcp and use search_tools, get_tool_schema, and execute.",
+    "developerName": "Quasiris",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "defaultPrompt": [
+      "List search apps in tenant demo",
+      "Show feeding progress for this tenant",
+      "Look up the search config for this app"
+    ]
+  }
+}

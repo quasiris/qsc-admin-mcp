@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "qsc-admin": {
+      "type": "http",
+      "url": "https://qsc.quasiris.de/qsc-admin-mcp",
+      "oauth": {
+        "client_id": "qsc-admin-mcp"
+      },
+      "scopes": [
+        "openid",
+        "profile",
+        "email"
+      ]
+    }
+  }
+}

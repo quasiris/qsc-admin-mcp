@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "qsc-admin": {
+      "url": "${ADMIN_MCP_URL}",
+      "auth": {
+        "CLIENT_ID": "qsc-admin-mcp",
+        "scopes": ["openid", "profile", "email"]
+      }
+    }
+  }
+}

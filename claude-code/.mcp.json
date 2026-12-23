@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "qsc-admin": {
+      "type": "http",
+      "url": "${user_config.admin_mcp_url}",
+      "oauth": {
+        "clientId": "qsc-admin-mcp",
+        "callbackPort": 3118,
+        "scopes": "openid profile email"
+      }
+    }
+  }
+}
